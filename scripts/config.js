@@ -6,7 +6,7 @@ const U = (id, w, h) =>
 // Kosongkan ("" / []) bagian opsional bila tidak dipakai: live, giftAddress, gifts, story.
 const C = {
   bride: {
-    full: "Khoerunnisa", // nama + gelar
+    full: "Khoerunnisa, S.Kom.", // nama + gelar
     nick: "Icha", // nama panggilan (tampil di cover)
     ig: "Khrnns_icha", // tanpa @
     wa: "6281224235253", // format 62xxx
